@@ -10,7 +10,7 @@ export const ISSUER = Object.freeze({
   headquarters: Object.freeze({ label: 'Headquarters', lines: Object.freeze(['Ganesh Nagar, Jaipur, Rajasthan, India']) }),
   office: Object.freeze({
     label: 'Office Address',
-    lines: Object.freeze(['Ganesh Nagar 1st', 'N', 'Jhotwara', 'Jaipur', 'Jaipur Greater (M Corp.) (Part)', 'Rajasthan' '302013', 'India']),
+    lines: Object.freeze(['Ganesh Nagar 1st', 'N', 'Jhotwara', 'Jaipur', 'Jaipur Greater (M Corp.) (Part)', 'Rajasthan', '302013', 'India']),
   }),
   phone: '7296003817',
   // Where clients pay. Printed on every quotation and invoice exactly as supplied by the business; no bank name was given, so none is shown.
